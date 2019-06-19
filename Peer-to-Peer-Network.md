@@ -1,4 +1,4 @@
-# Peer-to-Peer Network
+
 How do two computers usually communicate? For example, imagine that you have to send an email to a certain person called Alice. What do you do?  You follow the below steps:
 
 You open an email application such as Gmail, type in your email
